@@ -2,7 +2,7 @@
 
 An Omarchy bar widget that stays out of your bar while your machine is healthy, and shows up when the kernel reports hardware trouble. Click it to see what happened, in plain words.
 
-![Hardware Watch](preview.png)
+![Hardware Watch demo](demo.gif)
 
 Linux writes hardware errors to the kernel log, where almost nobody looks. A processor can log the same machine check on every boot for years without anyone noticing. Hardware Watch reads that log for you and tells you about:
 
