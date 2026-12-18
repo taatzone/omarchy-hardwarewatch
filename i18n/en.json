@@ -1,0 +1,62 @@
+{
+  "title": "Hardware Watch",
+  "tooltip.new": {
+    "one": "%1 new hardware problem. Click for details.",
+    "other": "%1 new hardware problems. Click for details."
+  },
+  "tooltip.throttled": "Your CPU slowed down to keep from overheating. Click for details.",
+  "loading": "Reading the kernel log…",
+  "unreadable": "Can't read the kernel log. Your user needs to be in the wheel or systemd-journal group.",
+  "allClear": {
+    "one": "No hardware problems in the last day.",
+    "other": "No hardware problems in the last %1 days."
+  },
+  "window": {
+    "one": "From the kernel log of the last day.",
+    "other": "From the kernel log of the last %1 days."
+  },
+  "group.times": {
+    "one": "Once",
+    "other": "%1 times"
+  },
+  "group.when": "%1, last on %2",
+  "group.boots": {
+    "one": "In one boot",
+    "other": "Across %1 boots"
+  },
+  "group.new": {
+    "one": "%1 new",
+    "other": "%1 new"
+  },
+  "latest": "Latest: %1",
+  "kind.cpu.title": "Processor error (machine check)",
+  "kind.cpu.body": "Your processor reported an internal error. One logged right at startup, the same on every boot, is usually left behind by the firmware, and a BIOS update often clears it. Errors while you work, or more of them over time, can mean overheating, unstable power or a failing CPU.",
+  "kind.platform.title": "Error reported by the firmware",
+  "kind.platform.body": "The firmware reported a hardware error. The line below names the part. A single corrected error is harmless; a steady stream points to failing hardware.",
+  "kind.memory.title": "Memory (RAM) error",
+  "kind.memory.body": "Your RAM had an error. Corrected ones (CE) were fixed on the fly: a few are harmless, many mean a stick is wearing out. Uncorrected ones (UE) can damage data: run a memory test such as memtest86+ soon.",
+  "kind.freeze.title": "System froze",
+  "kind.freeze.body": "A processor core stopped responding for many seconds. A one-off under heavy load happens; repeats point to a driver bug, overheating or failing hardware.",
+  "kind.gpu.title": "Graphics hang",
+  "kind.gpu.body": "The graphics chip stopped responding and was reset. It's usually a driver bug; if it keeps happening, update your system and check that the machine isn't overheating.",
+  "kind.disk.title": "Disk error",
+  "kind.disk.body": "Reading from or writing to a disk failed. A USB drive pulled out too soon can cause this. If it's your main disk, back up now and check its health with smartctl.",
+  "kind.pcie.title": "PCIe bus error",
+  "kind.pcie.body": "A device inside the computer (Wi-Fi, SSD or graphics) had a transmission error. Corrected ones are common and usually harmless; uncorrected ones can make the device stop working.",
+  "kind.usb.title": "USB device problem",
+  "kind.usb.body": "A USB device couldn't connect properly, or drew too much power. It's usually a bad cable, a weak hub or a faulty device: try another port or cable.",
+  "thermal.title": "Thermal throttling",
+  "thermal.body": "Your CPU was slowed down for %1 this boot to keep it from overheating. A lot of it means the fan or vents need cleaning, or the thermal paste has dried out.",
+  "thermal.none": "No thermal throttling this boot.",
+  "firmware.title": "Firmware",
+  "firmware.line": "BIOS %1 from %2",
+  "firmware.old": {
+    "one": "It's a year old.",
+    "other": "It's %1 years old. Your computer maker's support site says whether a newer one exists."
+  },
+  "gotIt": "Got it",
+  "gotIt.hint": "Hides the icon until something new happens.",
+  "duration.s": "%1 s",
+  "duration.min": "%1 min %2 s",
+  "duration.h": "%1 h %2 min"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.taatzone.hardwarewatch",
+  "name": "Hardware Watch",
+  "version": "1.0.0",
+  "author": "taatzone",
+  "license": "MIT",
+  "description": "Stays hidden while your machine is healthy, and tells you in plain words when the kernel reports hardware trouble: CPU machine checks, RAM, disk, PCIe, USB, GPU hangs, freezes and overheating",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Hardware Watch",
+    "description": "Appears only when the kernel reports hardware trouble, and explains it in plain words",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
