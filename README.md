@@ -36,6 +36,12 @@ Bind a key to open the card, even while the icon is hidden:
 omarchy-shell io.github.taatzone.hardwarewatch toggle
 ```
 
+or to press Got it without opening it:
+
+```
+omarchy-shell io.github.taatzone.hardwarewatch gotIt
+```
+
 ## What it runs
 
 Nothing leaves your machine. When the shell starts, it runs fixed commands with no user input in them:

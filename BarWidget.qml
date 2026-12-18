@@ -45,8 +45,10 @@ BarWidget {
   implicitWidth: visible ? button.implicitWidth : 0
   implicitHeight: button.implicitHeight
 
-  // Open, close or toggle the card from a key, even while the icon is hidden:
+  // Open, close or toggle the card from a key, even while the icon is hidden,
+  // or press Got it:
   //   omarchy-shell io.github.taatzone.hardwarewatch toggle
+  //   omarchy-shell io.github.taatzone.hardwarewatch gotIt
   readonly property bool opened: popupOpen
   function open() { popupOpen = true }
   function close() { popupOpen = false }
@@ -58,6 +60,7 @@ BarWidget {
     function open(): void { root.open() }
     function close(): void { root.close() }
     function toggle(): void { root.toggle() }
+    function gotIt(): void { root.acknowledge() }
   }
 
   Commons.Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
@@ -222,6 +225,9 @@ BarWidget {
       anchors.fill: parent
       contentWidth: width
       contentHeight: column.implicitHeight
+      // Scroll only when the card is too tall to fit, so a tap on a touchpad
+      // that moves a little can't turn into a flick and swallow a click.
+      interactive: contentHeight > height
       clip: true
       boundsBehavior: Flickable.StopAtBounds
 
